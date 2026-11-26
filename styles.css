@@ -5,6 +5,7 @@
 @import url(estilos/tarjeta.css);
 @import url(template/footer.css);
 @import url(template/layout.css);
+@import url(template/aside.css);
 :root {
     --color-primario: #f4f6fa;
     --color-texto-oscuro: #171515;

@@ -8,3 +8,14 @@
     color: var(--color-primario);
     text-decoration: underline;
 }
+.pie {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.pie__redes {
+  display: flex;
+  gap: var(--espaciado-medio);
+  list-style: none;
+}

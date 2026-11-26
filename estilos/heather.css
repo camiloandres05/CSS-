@@ -6,3 +6,17 @@
     padding: var(--padding-header);
     border-radius: 50px;
 }
+
+.encabezado {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.menu__lista {
+  display: flex;
+  gap: var(--espaciado-medio);
+  list-style: none;
+}
+
+
