@@ -1,19 +1,9 @@
-
-
-
-.catalogo {
-    background-color: var(--color-seccion);
-    padding: var(--espaciado-grande);
-}
-
 .pagina {
-    font-family: var(--fuente-principal);
-    color: var(--color-primario);
-    font-size: var(--espaciado-medio);
-    background-color: var(--color-pagina-fondo);
-    margin: 0;
-}
-.pagina {
+  font-family: var(--fuente-principal);
+  color: var(--color-primario);
+  font-size: var(--espaciado-medio);
+  background-color: var(--color-pagina-fondo);
+  margin: 0;
   display: flex;
   flex-direction: column;
   min-height: 100vh;
@@ -22,14 +12,20 @@
 .contenedor {
   display: flex;
   flex: 1;
+  gap: var(--espaciado-grande);
 }
 
 .principal {
   flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
 }
 
-
-
-
-
-
+.catalogo {
+  background-color: var(--color-seccion);
+  padding: var(--espaciado-grande);
+  margin-top: var(--espaciado-grande);
+  border-radius: 12px;
+  width: 100%;
+}

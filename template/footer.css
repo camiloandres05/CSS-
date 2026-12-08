@@ -19,3 +19,6 @@
   gap: var(--espaciado-medio);
   list-style: none;
 }
+.pie {
+    grid-area: footer;
+}
